@@ -4,24 +4,22 @@
         <attribute name="name" value="Exercicio"/>
         <attribute name="authors" value="I1HN"/>
         <attribute name="about" value=""/>
-        <attribute name="saved" value="2026-04-15 12:11:49 "/>
+        <attribute name="saved" value="2026-04-15 12:21:32 "/>
         <attribute name="created" value="STFITjtFQ0U0MzZTRU5BSTsyMDI2LTA0LTE1OyIwOTo0NDoyNiAiOzIyMDI="/>
-        <attribute name="edited" value="STFITjtFQ0U0MzZTRU5BSTsyMDI2LTA0LTE1OyIxMjoxMTo0OSAiOzE7MjMwMw=="/>
+        <attribute name="edited" value="STFITjtFQ0U0MzZTRU5BSTsyMDI2LTA0LTE1OyIxMjoyMTozMiAiOzM7MjI5OA=="/>
     </attributes>
     <function name="Main" type="None" variable="">
         <parameters/>
         <body>
-            <declare name="valor, valordescontado, cashback" type="Real" array="False" size=""/>
-            <output expression="&quot;insira o valor da sua compra&quot;" newline="True"/>
-            <input variable="valor"/>
-            <if expression="valor &gt;= 150">
+            <declare name="altura" type="Real" array="False" size=""/>
+            <output expression="&quot;Poderia informar sua altura?&quot;" newline="True"/>
+            <input variable="altura"/>
+            <if expression="altura &gt;= 1.40">
                 <then>
-                    <assign variable="valordescontado" expression="valor - (valor * 2/100)"/>
-                    <output expression="&quot;sua compra nao passou de 150 reais, entao voce vai ter um cashback de:&quot; &amp;toFixed (cashback, 2)" newline="True"/>
+                    <output expression="&quot;Entrada permitida&quot;" newline="True"/>
                 </then>
                 <else>
-                    <assign variable="cashback" expression="valor * 2/100"/>
-                    <output expression="&quot;Sua compra passou de 150 reais, entao ele sera descontado e tera um novo valor de:&quot; &amp;valordescontado" newline="True"/>
+                    <output expression="&quot;Entrada proibida&quot;" newline="True"/>
                 </else>
             </if>
         </body>
