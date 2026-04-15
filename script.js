@@ -1,5 +1,10 @@
-let altura
-altura = Number(prompt("Poderia informar sua altura?"));
-if(isNaN(altura)){alert("voce nao digitou um numero");}
-else if(altura >= 1.40 ){alert("Entrada permitida")}
-else{alert("Entrada proibida")}
+let senha = prompt("cadastre sua senha");
+let senha2 = prompt("Digite sua senha novamente");
+
+if(senha == senha2) {
+    alert("Acesso autorizado");
+}
+else{
+    alert("Senha invalida");
+
+}
