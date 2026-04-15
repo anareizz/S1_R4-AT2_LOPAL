@@ -4,22 +4,24 @@
         <attribute name="name" value="Exercicio"/>
         <attribute name="authors" value="I1HN"/>
         <attribute name="about" value=""/>
-        <attribute name="saved" value="2026-04-15 08:28:39 "/>
-        <attribute name="created" value="STFITjtFQ0U0MzZTRU5BSTsyMDI2LTA0LTE1OyIwNzo1MDo0MyAiOzIxOTY="/>
-        <attribute name="edited" value="STFITjtFQ0U0MzZTRU5BSTsyMDI2LTA0LTE1OyIwODoyODozOSAiOzE7MjMxNQ=="/>
+        <attribute name="saved" value="2026-04-15 12:11:49 "/>
+        <attribute name="created" value="STFITjtFQ0U0MzZTRU5BSTsyMDI2LTA0LTE1OyIwOTo0NDoyNiAiOzIyMDI="/>
+        <attribute name="edited" value="STFITjtFQ0U0MzZTRU5BSTsyMDI2LTA0LTE1OyIxMjoxMTo0OSAiOzE7MjMwMw=="/>
     </attributes>
     <function name="Main" type="None" variable="">
         <parameters/>
         <body>
-            <declare name="numero" type="Integer" array="False" size=""/>
-            <output expression="&quot;Digite um n&#250;mero&quot;" newline="True"/>
-            <input variable="numero"/>
-            <if expression="numero % 2== 0">
+            <declare name="valor, valordescontado, cashback" type="Real" array="False" size=""/>
+            <output expression="&quot;insira o valor da sua compra&quot;" newline="True"/>
+            <input variable="valor"/>
+            <if expression="valor &gt;= 150">
                 <then>
-                    <output expression="&quot;O n&#250;mero &#233; par&quot;" newline="True"/>
+                    <assign variable="valordescontado" expression="valor - (valor * 2/100)"/>
+                    <output expression="&quot;sua compra nao passou de 150 reais, entao voce vai ter um cashback de:&quot; &amp;toFixed (cashback, 2)" newline="True"/>
                 </then>
                 <else>
-                    <output expression="&quot;O n&#250;mero &#233; impar&quot;" newline="True"/>
+                    <assign variable="cashback" expression="valor * 2/100"/>
+                    <output expression="&quot;Sua compra passou de 150 reais, entao ele sera descontado e tera um novo valor de:&quot; &amp;valordescontado" newline="True"/>
                 </else>
             </if>
         </body>

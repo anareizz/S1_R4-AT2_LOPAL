@@ -8,6 +8,6 @@ if(isNaN(valor)){
 
     }else{
         cashback=valor * 2/100
-        alert("sua compra nao passou de 150 reais, entao voce vai ter um cashback de:" &toFixed (cashback, 2))
+        alert ("sua compra nao passou de 150 reais, entao voce vai ter um cashback de:" &toFixed (cashback, 2))
     }
 }
